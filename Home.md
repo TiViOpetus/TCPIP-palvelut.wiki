@@ -20,3 +20,11 @@ Käyttäjän näkökulmasta tärkein ydinpalvelu on DNS-nimipalvelu. Käyttäjä
 DNS-on hajautettu tietokanta, joka koostuu tasoista. Host-nimi `www.raseko.fi.` kertoo, että koneen nimi on `www`, jonka omistaa organisaatio `raseko`, joka sijaitsee suomalaisessa verkossa `fi`. Lisäksi täydelliseen DNS-nimeen (Fully Qualified Domain Name, FQDN) kuuluu juuren tunniste `.`. Sitä käyetään DNS-palvelimen asetuksissa, mutta tavallisessa selainkäytössä sitä ei kirjoiteta osoitteen perään.
 
 ![DNS-hierarkia](https://github.com/TiViOpetus/TCPIP-palvelut/assets/24242044/b62575bb-82e7-446e-94b6-82c9400b9a81)
+
+Työasema kysyy aina ensin nimeä vastaavaa IP-osoitetta omalta DNS-palvelimelta. Kuvassa Rasekon DNS. Kyselyyn voidaan vastata kolmella eri tavalla:
+
+1. Iteratiivinen kysely: Jos kysytään organisaatioon kuulumatonta konetta, käsketään työasemaa kysymään juuritason nimipalvelimilta, joiden IP-osoitteet lähetetään kysyvälle työasemalle (ei nykyisin).
+
+2. Rekursiivinen kysely: Oma DNS-palvelin kysyy juuresta ja jatkaa kyselyä kunnes vastaus saadaan ja kertoo sen työasemalle (ei nykyisin)
+
+3. Forwarders-kysely: Oma DNS-palvelin kysyy tietoa hierarkissa seuraavan tason palvelimelta, joka on käytännössä oman Internet-operaattorin DNS. Kun vastaus on saatu, annetaan se työasemalle ja tallennetaan se samalla oman DNS-palvelimen välimuistiin muiden työasemien kyselyjen varalta. 
