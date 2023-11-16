@@ -28,3 +28,5 @@ Työasema kysyy aina ensin nimeä vastaavaa IP-osoitetta omalta DNS-palvelimelta
 2. Rekursiivinen kysely: Oma DNS-palvelin kysyy juuresta ja jatkaa kyselyä kunnes vastaus saadaan ja kertoo sen työasemalle (ei nykyisin)
 
 3. Forwarders-kysely: Oma DNS-palvelin kysyy tietoa hierarkissa seuraavan tason palvelimelta, joka on käytännössä oman Internet-operaattorin DNS. Kun vastaus on saatu, annetaan se työasemalle ja tallennetaan se samalla oman DNS-palvelimen välimuistiin muiden työasemien kyselyjen varalta. 
+
+![DNSForward](https://github.com/TiViOpetus/TCPIP-palvelut/assets/24242044/49f70630-53fa-4a93-a129-7c8582b603ec)
