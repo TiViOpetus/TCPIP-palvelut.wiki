@@ -13,3 +13,10 @@ Dynamic Host Configuration Protocol (DHCP) | Antaa koneelle automaattisesti sen 
 ![TCPIP-ydinpalvelut drawio](https://github.com/TiViOpetus/TCPIP-palvelut/assets/24242044/89da6e2b-fbe6-49f9-a909-842a973cc9bc)
 
 VMWare:n NAT-verkossa (Network Address Translation) on valmiina verkon ydinpalvelut. Koulun koneissa NAT-verkko on aina 192.168.196.0/24. Jos käytät VMWarea kotona, ohjelma arpoo verkon osoitteen. Sen voi muuttaa samaksi kuin koulussa VMWare Network Editor -ohjelman avulla.
+
+## Nimipalvelut
+Käyttäjän näkökulmasta tärkein ydinpalvelu on DNS-nimipalvelu. Käyttäjä tietää tai saa hakukoneelta haluamansa palvelimen nimen. Yhteyden aikaansaamiseksi se pitää muuttaa IP-osoitteeksi. Käyttäjän työaseman asetuksissa pitää olla ns. ensisijaisen DNS-palvelimen IP-osoite. Yritysverkossa se on AD-palvelimeen integroidun DNS-palvelimen osoite. Kotiverkossa taas käytetään operaattorin DNS-palvelimen IP-osoitetta.
+
+DNS-on hajautettu tietokanta, joka koostuu tasoista. Host-nimi `www.raseko.fi.` kertoo, että koneen nimi on `www`, jonka omistaa organisaatio `raseko`, joka sijaitsee suomalaisessa verkossa `fi`. Lisäksi täydelliseen DNS-nimeen (Fully Qualified Domain Name, FQDN) kuuluu juuren tunniste `.`. Sitä käyetään DNS-palvelimen asetuksissa, mutta tavallisessa selainkäytössä sitä ei kirjoiteta osoitteen perään.
+
+![DNS-hierarkia](https://github.com/TiViOpetus/TCPIP-palvelut/assets/24242044/b62575bb-82e7-446e-94b6-82c9400b9a81)
